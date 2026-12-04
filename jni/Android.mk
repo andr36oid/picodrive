@@ -29,6 +29,10 @@ asm_mix      := 0
 asm_32xdraw  := 0
 asm_32xmemory := 0
 
+ifeq ($(TARGET_ARCH),arm64)
+  use_sh2drc   := 1
+endif
+
 ifeq ($(TARGET_ARCH),arm)
 #  use_cyclone  := 1
 #  use_fame     := 0
